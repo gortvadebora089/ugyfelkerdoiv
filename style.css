@@ -43,3 +43,5 @@ nav button.completed .step-title{color:#246b38}
 nav button.completed:not(:last-child)::after{background:#318449}
 .question-help{font-size:.84rem;line-height:1.55;color:#6b7074;font-style:italic;font-weight:400;margin:6px 0 12px}
 .export-actions{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:35px;padding-top:22px;border-top:1px solid #dce7eb}.export-actions button{font-size:.88rem}.import-label{font-size:.87rem;color:#284e71}.import-label input{display:block;max-width:100%;margin-top:5px}.export-actions p{width:100%;font-size:.85rem;color:#526b79;margin:0}
+
+[hidden] { display: none !important; }
